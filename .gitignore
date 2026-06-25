@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+gateway.db
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+gateway.db-journal
+
+gateway.db*
